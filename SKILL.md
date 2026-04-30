@@ -1,3 +1,8 @@
+---
+name: cuj-design
+description: Design product features from approved critical user journeys, generate CUJ-nested OpenSpec specs, track stacked PR order, and enforce approval gates before spec creation and implementation.
+---
+
 # CUJ Feature Design Skill
 
 Design product features from Critical User Journeys (CUJs), then convert those journeys into implementation-ready OpenSpec specifications. Each specification tracks its implementation target as a Git submodule pinned to a target repository and branch.
