@@ -2,6 +2,25 @@
 
 This repository is a single stop-shop for feature design based on Critical User Journeys (CUJs).
 
+## Install as a Skill
+
+Install globally from GitHub:
+
+```bash
+npx skills add https://github.com/exokomodo/skill-cuj-design cuj-design -g
+```
+
+Important:
+
+1. The CLI clones from GitHub, not your local working tree.
+2. If you see "No skills found", make sure `SKILL.md` changes are committed and pushed to `origin`.
+
+For local validation before pushing:
+
+```bash
+npx skills add . cuj-design -g
+```
+
 ## What This Repo Stores
 
 1. Product CUJ definitions in markdown.
