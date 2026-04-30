@@ -7,9 +7,9 @@ Use this file to track stacked PR order for this CUJ. Keep each spec as a separa
 
 ## Stack Order
 
-| Order | Spec Slug | Branch | PR | Depends On | Review Status | Merge Status | Deploy Order | Notes |
-|---|---|---|---|---|---|---|---|---|
-| 1 | <spec-slug> | <branch-name> | <https://...> | none | planned | not-merged | 1 | <notes> |
+| Order | Spec Slug   | Branch        | PR            | Depends On | Review Status | Merge Status | Deploy Order | Notes   |
+| ----- | ----------- | ------------- | ------------- | ---------- | ------------- | ------------ | ------------ | ------- |
+| 1     | <spec-slug> | <branch-name> | <https://...> | none       | planned       | not-merged   | 1            | <notes> |
 
 ## Rules
 

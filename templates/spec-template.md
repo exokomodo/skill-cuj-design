@@ -2,7 +2,7 @@
 spec_id: SPEC-<NNN>
 title: <Feature Spec Title>
 source_cujs:
-   - cuj/<cuj-slug>/cuj.md
+  - cuj/<cuj-slug>/cuj.md
 cuj_approval_required: true
 cuj_approval_status: approved
 status: draft
